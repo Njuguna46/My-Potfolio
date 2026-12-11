@@ -6,4 +6,10 @@ export const projects = [
     url: 'https://njuguna46.github.io/lance-outreach-map/',
     tags: ['GitHub'],
   },
+  {
+  title: 'Olkaria Fault Diagnostician',
+  description: 'A 3D neuro-symbolic AI twin that diagnoses geothermal turbine faults using a neural network and rule-based inference in the browser.',
+  url: 'https://njuguna46.github.io/geothermal-fault-diagnosis/',
+  tags: ['JavaScript', 'A-Frame', 'AI'],
+},
 ];
