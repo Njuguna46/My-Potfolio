@@ -18,4 +18,10 @@ export const projects = [
     url: 'https://rollball-team-management-system.vercel.app/',
     tags: ['Vercel', 'Web App'],
   },
+  {
+    title: 'Relay Support',
+    description: 'An AI agent desk that runs support requests through guardrails, intent detection, retrieval, tools, and escalation, with a live pipeline view of what happened.',
+    url: 'https://relay-support-two.vercel.app/',
+    tags: ['Next.js', 'AI Agent', 'Vercel'],
+  },
 ];
